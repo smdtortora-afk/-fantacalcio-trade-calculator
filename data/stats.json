@@ -4,10 +4,10 @@
   "source": "fantacalcio.it/italia",
   "status": "ok",
   "sourceUrl": "https://www.fantacalcio.it/statistiche-serie-a/2026-27/italia",
-  "lastAttemptAt": "2026-12-18T12:46:28+00:00",
-  "lastSuccessAt": "2026-12-18T12:46:28+00:00",
+  "lastAttemptAt": "2026-12-19T12:09:27+00:00",
+  "lastSuccessAt": "2026-12-19T12:09:27+00:00",
   "error": null,
-  "matchday": 15,
+  "matchday": 16,
   "matched": 535,
   "total": 535,
   "players": [
@@ -27,7 +27,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -45,7 +45,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -63,7 +63,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -81,7 +81,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -99,7 +99,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -117,7 +117,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -135,14 +135,14 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 6.53,
-      "fm": 5.87,
+      "pv": 16,
+      "mv": 6.56,
+      "fm": 5.81,
       "goals": 0,
-      "conceded": 13,
+      "conceded": 15,
       "penaltySaved": 1,
       "assists": 0,
       "yellow": 0,
@@ -153,7 +153,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -171,7 +171,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -189,14 +189,14 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 6.37,
-      "fm": 4.63,
+      "pv": 16,
+      "mv": 6.28,
+      "fm": 4.28,
       "goals": 0,
-      "conceded": 26,
+      "conceded": 32,
       "penaltySaved": 0,
       "assists": 0,
       "yellow": 0,
@@ -207,7 +207,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -225,7 +225,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -243,7 +243,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -261,7 +261,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -279,14 +279,14 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 6.03,
-      "fm": 4.33,
+      "pv": 16,
+      "mv": 6.0,
+      "fm": 4.09,
       "goals": 0,
-      "conceded": 28,
+      "conceded": 33,
       "penaltySaved": 1,
       "assists": 0,
       "yellow": 1,
@@ -297,7 +297,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -315,7 +315,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -333,7 +333,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -351,7 +351,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -369,7 +369,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -387,7 +387,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -405,7 +405,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -423,7 +423,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -441,7 +441,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -459,7 +459,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -477,7 +477,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -495,7 +495,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -513,7 +513,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -531,7 +531,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -549,7 +549,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -567,7 +567,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -585,7 +585,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -603,7 +603,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -621,7 +621,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -639,7 +639,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -657,14 +657,14 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 4,
-      "mv": 6.38,
-      "fm": 5.12,
+      "pv": 5,
+      "mv": 6.5,
+      "fm": 5.3,
       "goals": 0,
-      "conceded": 5,
+      "conceded": 6,
       "penaltySaved": 0,
       "assists": 0,
       "yellow": 0,
@@ -675,7 +675,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -693,7 +693,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -711,7 +711,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -729,7 +729,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -747,7 +747,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -765,7 +765,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -783,7 +783,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -801,7 +801,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -819,7 +819,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -837,7 +837,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -855,7 +855,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -873,7 +873,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -891,7 +891,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -909,7 +909,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -927,7 +927,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -945,7 +945,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -963,7 +963,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -981,7 +981,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -999,7 +999,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1017,7 +1017,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1035,7 +1035,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1053,7 +1053,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1071,7 +1071,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1089,7 +1089,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1107,7 +1107,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1125,7 +1125,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1143,7 +1143,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -1161,16 +1161,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 6.14,
-      "fm": 6.36,
+      "pv": 15,
+      "mv": 6.23,
+      "fm": 6.57,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 3,
+      "assists": 5,
       "yellow": 0,
       "red": 0,
       "name": "Dimarco",
@@ -1179,7 +1179,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -1197,7 +1197,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -1215,7 +1215,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1233,7 +1233,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -1251,7 +1251,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -1269,12 +1269,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 5.79,
-      "fm": 5.86,
+      "pv": 15,
+      "mv": 5.83,
+      "fm": 5.9,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1287,12 +1287,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 11,
-      "mv": 6.09,
-      "fm": 6.27,
+      "pv": 12,
+      "mv": 6.08,
+      "fm": 6.25,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1305,12 +1305,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 10,
-      "mv": 6.2,
-      "fm": 6.5,
+      "pv": 11,
+      "mv": 6.14,
+      "fm": 6.41,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1323,7 +1323,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -1341,7 +1341,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1359,7 +1359,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1377,7 +1377,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -1395,7 +1395,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1413,7 +1413,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -1431,7 +1431,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -1449,7 +1449,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -1467,7 +1467,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -1485,7 +1485,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -1503,7 +1503,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1521,7 +1521,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -1539,7 +1539,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1557,7 +1557,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1575,7 +1575,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -1593,7 +1593,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -1611,12 +1611,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 6,
-      "mv": 5.75,
-      "fm": 5.83,
+      "pv": 7,
+      "mv": 5.79,
+      "fm": 5.86,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1629,7 +1629,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -1647,7 +1647,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -1665,7 +1665,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1683,12 +1683,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.0,
-      "fm": 6.08,
+      "pv": 14,
+      "mv": 5.89,
+      "fm": 5.96,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1701,12 +1701,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 6.29,
-      "fm": 6.46,
+      "pv": 15,
+      "mv": 6.2,
+      "fm": 6.37,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1719,7 +1719,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -1737,16 +1737,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 11,
-      "mv": 6.64,
-      "fm": 7.18,
+      "pv": 12,
+      "mv": 6.62,
+      "fm": 7.21,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 3,
+      "assists": 4,
       "yellow": 0,
       "red": 0,
       "name": "Tavares N.",
@@ -1755,12 +1755,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 12,
-      "mv": 5.88,
-      "fm": 6.33,
+      "pv": 13,
+      "mv": 5.85,
+      "fm": 6.27,
       "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1773,7 +1773,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -1791,7 +1791,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -1809,7 +1809,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1827,7 +1827,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -1845,7 +1845,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -1863,7 +1863,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -1881,7 +1881,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -1899,7 +1899,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -1917,12 +1917,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 5.96,
-      "fm": 5.73,
+      "pv": 14,
+      "mv": 5.89,
+      "fm": 5.68,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -1935,7 +1935,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -1953,7 +1953,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -1971,7 +1971,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -1989,7 +1989,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -2007,7 +2007,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -2025,7 +2025,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -2043,7 +2043,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -2061,7 +2061,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -2079,7 +2079,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -2097,7 +2097,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -2115,7 +2115,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -2133,7 +2133,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -2151,7 +2151,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -2169,7 +2169,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -2187,7 +2187,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -2205,7 +2205,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -2223,7 +2223,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -2241,7 +2241,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -2259,7 +2259,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -2277,7 +2277,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -2295,7 +2295,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -2313,7 +2313,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -2331,7 +2331,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -2349,7 +2349,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -2367,7 +2367,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -2385,7 +2385,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -2403,7 +2403,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -2421,7 +2421,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -2439,7 +2439,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -2457,7 +2457,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -2475,12 +2475,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 5.61,
-      "fm": 5.61,
+      "pv": 15,
+      "mv": 5.57,
+      "fm": 5.57,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -2493,12 +2493,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 5.68,
-      "fm": 5.75,
+      "pv": 15,
+      "mv": 5.63,
+      "fm": 5.7,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -2511,7 +2511,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -2529,7 +2529,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -2547,7 +2547,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -2565,7 +2565,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -2583,7 +2583,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -2601,7 +2601,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -2619,7 +2619,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -2637,7 +2637,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -2655,7 +2655,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -2673,12 +2673,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 8,
+      "pv": 9,
       "mv": 6.0,
-      "fm": 5.88,
+      "fm": 5.89,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -2691,7 +2691,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -2709,7 +2709,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -2727,7 +2727,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -2745,7 +2745,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -2763,7 +2763,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -2781,7 +2781,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -2799,7 +2799,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -2817,7 +2817,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -2835,7 +2835,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -2853,12 +2853,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 5,
-      "mv": 5.7,
-      "fm": 5.7,
+      "pv": 6,
+      "mv": 5.75,
+      "fm": 5.75,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -2871,7 +2871,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -2889,12 +2889,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.19,
-      "fm": 6.5,
+      "pv": 14,
+      "mv": 6.18,
+      "fm": 6.46,
       "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
@@ -2907,7 +2907,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -2925,7 +2925,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -2943,7 +2943,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -2961,7 +2961,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -2979,7 +2979,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -2997,7 +2997,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -3015,7 +3015,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -3033,7 +3033,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -3051,7 +3051,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -3069,7 +3069,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -3087,7 +3087,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -3105,7 +3105,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -3123,7 +3123,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -3141,7 +3141,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -3159,17 +3159,17 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 12,
-      "mv": 5.79,
-      "fm": 5.67,
+      "pv": 13,
+      "mv": 5.69,
+      "fm": 5.54,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 0,
-      "yellow": 3,
+      "yellow": 4,
       "red": 0,
       "name": "Cittadini",
       "team": "Frosinone",
@@ -3177,7 +3177,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -3195,12 +3195,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 9,
-      "mv": 5.61,
-      "fm": 5.39,
+      "pv": 10,
+      "mv": 5.5,
+      "fm": 5.3,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -3213,12 +3213,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 5.61,
-      "fm": 5.75,
+      "pv": 15,
+      "mv": 5.53,
+      "fm": 5.67,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -3231,7 +3231,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -3249,7 +3249,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -3267,7 +3267,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -3285,7 +3285,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -3303,7 +3303,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -3321,7 +3321,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -3339,7 +3339,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -3357,7 +3357,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -3375,7 +3375,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -3393,7 +3393,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -3411,7 +3411,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -3429,7 +3429,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -3447,7 +3447,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -3465,7 +3465,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -3483,7 +3483,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -3501,7 +3501,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -3519,7 +3519,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -3537,7 +3537,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -3555,7 +3555,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -3573,7 +3573,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -3591,7 +3591,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -3609,17 +3609,17 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 6.2,
-      "fm": 6.57,
+      "pv": 16,
+      "mv": 6.22,
+      "fm": 6.53,
       "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 0,
-      "yellow": 1,
+      "yellow": 2,
       "red": 0,
       "name": "Floriani Mussolini",
       "team": "Lazio",
@@ -3627,7 +3627,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -3645,7 +3645,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -3663,7 +3663,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -3681,7 +3681,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -3699,7 +3699,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -3717,7 +3717,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -3735,7 +3735,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -3753,7 +3753,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -3771,7 +3771,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -3789,7 +3789,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -3807,7 +3807,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -3825,7 +3825,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -3843,7 +3843,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -3861,7 +3861,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -3879,7 +3879,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -3897,7 +3897,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -3915,7 +3915,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -3933,7 +3933,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -3951,7 +3951,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -3969,7 +3969,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -3987,7 +3987,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -4005,7 +4005,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -4023,7 +4023,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4041,7 +4041,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -4059,12 +4059,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 3,
-      "mv": 5.67,
-      "fm": 5.67,
+      "pv": 4,
+      "mv": 5.62,
+      "fm": 5.62,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -4077,7 +4077,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -4095,7 +4095,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -4113,7 +4113,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4131,7 +4131,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4149,7 +4149,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -4167,7 +4167,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -4185,7 +4185,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4203,7 +4203,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -4221,17 +4221,17 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 3,
+      "pv": 4,
       "mv": 6.0,
-      "fm": 6.0,
+      "fm": 5.88,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 0,
-      "yellow": 0,
+      "yellow": 1,
       "red": 0,
       "name": "Lazzari",
       "team": "Lazio",
@@ -4239,7 +4239,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -4257,7 +4257,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4275,7 +4275,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -4293,7 +4293,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -4311,7 +4311,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -4329,7 +4329,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -4347,7 +4347,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -4365,7 +4365,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -4383,7 +4383,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -4401,7 +4401,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -4419,7 +4419,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4437,7 +4437,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4455,7 +4455,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4473,7 +4473,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -4491,7 +4491,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -4509,7 +4509,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -4527,7 +4527,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -4545,7 +4545,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -4563,12 +4563,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 3,
-      "mv": 6.0,
-      "fm": 6.0,
+      "pv": 4,
+      "mv": 5.62,
+      "fm": 5.62,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -4581,7 +4581,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -4599,7 +4599,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -4617,7 +4617,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -4635,7 +4635,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -4653,7 +4653,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -4671,7 +4671,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -4689,7 +4689,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -4707,7 +4707,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -4725,13 +4725,13 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 6.29,
-      "fm": 6.82,
-      "goals": 2,
+      "pv": 15,
+      "mv": 6.4,
+      "fm": 7.3,
+      "goals": 4,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 3,
@@ -4743,17 +4743,17 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.58,
-      "fm": 7.69,
-      "goals": 4,
+      "pv": 14,
+      "mv": 6.57,
+      "fm": 7.79,
+      "goals": 5,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 7,
-      "yellow": 3,
+      "yellow": 4,
       "red": 0,
       "name": "Zaccagni",
       "team": "Lazio",
@@ -4761,7 +4761,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -4779,7 +4779,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -4797,7 +4797,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -4815,7 +4815,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -4833,7 +4833,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -4851,7 +4851,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -4869,7 +4869,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -4887,7 +4887,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -4905,7 +4905,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -4923,7 +4923,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -4941,7 +4941,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -4959,7 +4959,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -4977,7 +4977,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -4995,7 +4995,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -5013,7 +5013,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -5031,7 +5031,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -5049,7 +5049,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -5067,7 +5067,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -5085,16 +5085,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 6.5,
-      "fm": 7.3,
-      "goals": 5,
+      "pv": 16,
+      "mv": 6.53,
+      "fm": 7.53,
+      "goals": 6,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 0,
+      "assists": 1,
       "yellow": 0,
       "red": 0,
       "name": "Frattesi",
@@ -5103,7 +5103,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -5121,11 +5121,11 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 8,
-      "mv": 5.88,
+      "pv": 9,
+      "mv": 5.89,
       "fm": 6.0,
       "goals": 0,
       "conceded": 0,
@@ -5139,7 +5139,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -5157,7 +5157,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -5175,12 +5175,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 6.67,
-      "fm": 7.83,
+      "pv": 16,
+      "mv": 6.53,
+      "fm": 7.62,
       "goals": 5,
       "conceded": 0,
       "penaltySaved": 0,
@@ -5193,7 +5193,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -5211,7 +5211,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -5229,12 +5229,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 10,
+      "pv": 11,
       "mv": 6.05,
-      "fm": 6.4,
+      "fm": 6.36,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -5247,7 +5247,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -5265,7 +5265,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -5283,7 +5283,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -5301,7 +5301,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -5319,7 +5319,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -5337,7 +5337,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -5355,13 +5355,13 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 6.4,
-      "fm": 7.2,
-      "goals": 3,
+      "pv": 16,
+      "mv": 6.38,
+      "fm": 7.31,
+      "goals": 4,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 4,
@@ -5373,7 +5373,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -5391,7 +5391,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -5409,7 +5409,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -5427,7 +5427,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -5445,7 +5445,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -5463,12 +5463,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 12,
-      "mv": 6.12,
-      "fm": 6.71,
+      "pv": 13,
+      "mv": 6.04,
+      "fm": 6.58,
       "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
@@ -5481,7 +5481,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -5499,7 +5499,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -5517,7 +5517,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -5535,7 +5535,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -5553,7 +5553,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -5571,7 +5571,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -5589,7 +5589,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -5607,7 +5607,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -5625,7 +5625,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -5643,7 +5643,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -5661,7 +5661,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -5679,7 +5679,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -5697,7 +5697,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -5715,7 +5715,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -5733,7 +5733,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -5751,7 +5751,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -5769,7 +5769,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -5787,7 +5787,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -5805,7 +5805,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -5823,7 +5823,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -5841,16 +5841,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 6.57,
-      "fm": 7.82,
-      "goals": 5,
+      "pv": 15,
+      "mv": 6.67,
+      "fm": 8.1,
+      "goals": 6,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 3,
+      "assists": 4,
       "yellow": 1,
       "red": 0,
       "name": "Isaksen",
@@ -5859,7 +5859,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -5877,7 +5877,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -5895,7 +5895,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -5913,7 +5913,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -5931,7 +5931,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -5949,7 +5949,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -5967,7 +5967,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -5985,7 +5985,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -6003,7 +6003,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -6021,7 +6021,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -6039,7 +6039,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -6057,7 +6057,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -6075,12 +6075,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.23,
-      "fm": 6.5,
+      "pv": 14,
+      "mv": 6.11,
+      "fm": 6.36,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -6093,7 +6093,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -6111,7 +6111,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -6129,7 +6129,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -6147,7 +6147,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -6165,7 +6165,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -6183,7 +6183,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -6201,7 +6201,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -6219,7 +6219,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -6237,7 +6237,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -6255,7 +6255,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -6273,7 +6273,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -6291,7 +6291,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -6309,7 +6309,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -6327,13 +6327,13 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 5,
-      "mv": 6.2,
-      "fm": 6.1,
-      "goals": 0,
+      "pv": 6,
+      "mv": 6.5,
+      "fm": 7.42,
+      "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 0,
@@ -6345,7 +6345,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -6363,7 +6363,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -6381,7 +6381,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -6399,7 +6399,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -6417,7 +6417,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -6435,7 +6435,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -6453,7 +6453,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -6471,7 +6471,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -6489,7 +6489,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -6507,7 +6507,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -6525,12 +6525,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 10,
-      "mv": 5.5,
-      "fm": 5.7,
+      "pv": 11,
+      "mv": 5.55,
+      "fm": 5.73,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -6543,7 +6543,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -6561,7 +6561,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -6579,7 +6579,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -6597,7 +6597,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -6615,7 +6615,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -6633,7 +6633,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -6651,16 +6651,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 10,
-      "mv": 6.15,
-      "fm": 6.65,
+      "pv": 11,
+      "mv": 6.14,
+      "fm": 6.68,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 2,
+      "assists": 3,
       "yellow": 0,
       "red": 0,
       "name": "Zerbin",
@@ -6669,7 +6669,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -6687,7 +6687,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -6705,12 +6705,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 6.39,
-      "fm": 6.36,
+      "pv": 15,
+      "mv": 6.47,
+      "fm": 6.43,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -6723,7 +6723,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -6741,7 +6741,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -6759,7 +6759,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -6777,7 +6777,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -6795,7 +6795,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -6813,7 +6813,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -6831,7 +6831,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -6849,7 +6849,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -6867,7 +6867,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -6885,7 +6885,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -6903,7 +6903,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -6921,7 +6921,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -6939,7 +6939,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -6957,7 +6957,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -6975,7 +6975,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -6993,12 +6993,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 8,
-      "mv": 5.94,
-      "fm": 6.0,
+      "pv": 9,
+      "mv": 5.89,
+      "fm": 5.94,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -7011,7 +7011,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -7029,16 +7029,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 9,
-      "mv": 6.06,
-      "fm": 6.39,
-      "goals": 1,
+      "pv": 10,
+      "mv": 6.25,
+      "fm": 6.95,
+      "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 1,
+      "assists": 2,
       "yellow": 0,
       "red": 1,
       "name": "Dele-Bashiru",
@@ -7047,12 +7047,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 5.8,
-      "fm": 5.93,
+      "pv": 16,
+      "mv": 5.78,
+      "fm": 5.91,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -7065,12 +7065,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 15,
-      "mv": 5.57,
-      "fm": 5.5,
+      "pv": 16,
+      "mv": 5.53,
+      "fm": 5.47,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -7083,7 +7083,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -7101,7 +7101,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -7119,7 +7119,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -7137,7 +7137,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -7155,7 +7155,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -7173,7 +7173,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -7191,7 +7191,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -7209,7 +7209,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -7227,7 +7227,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -7245,7 +7245,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7263,7 +7263,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -7281,7 +7281,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -7299,7 +7299,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -7317,7 +7317,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -7335,7 +7335,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7353,12 +7353,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 4,
-      "mv": 5.75,
-      "fm": 6.75,
+      "pv": 5,
+      "mv": 5.8,
+      "fm": 6.6,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -7371,7 +7371,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -7389,7 +7389,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -7407,7 +7407,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -7425,7 +7425,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -7443,7 +7443,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -7461,7 +7461,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -7479,7 +7479,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -7497,7 +7497,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -7515,7 +7515,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -7533,7 +7533,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -7551,7 +7551,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7569,12 +7569,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 3,
-      "mv": 5.67,
-      "fm": 5.67,
+      "pv": 4,
+      "mv": 6.0,
+      "fm": 6.0,
       "goals": 0,
       "conceded": 0,
       "penaltySaved": 0,
@@ -7587,7 +7587,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -7605,7 +7605,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -7623,7 +7623,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -7641,7 +7641,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -7659,7 +7659,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -7677,7 +7677,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -7695,7 +7695,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -7713,7 +7713,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -7731,7 +7731,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -7749,7 +7749,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -7767,10 +7767,10 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 1,
+      "pv": 2,
       "mv": 6.0,
       "fm": 6.0,
       "goals": 0,
@@ -7785,7 +7785,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7803,7 +7803,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -7821,7 +7821,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7839,7 +7839,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -7857,7 +7857,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7875,7 +7875,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7893,7 +7893,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -7911,7 +7911,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -7929,7 +7929,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7947,7 +7947,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7965,7 +7965,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -7983,7 +7983,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 3,
@@ -8001,7 +8001,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -8019,7 +8019,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -8037,7 +8037,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -8055,7 +8055,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -8073,7 +8073,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -8091,16 +8091,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 8,
-      "mv": 6.75,
-      "fm": 9.38,
+      "pv": 9,
+      "mv": 6.72,
+      "fm": 9.17,
       "goals": 7,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 1,
+      "assists": 2,
       "yellow": 2,
       "red": 0,
       "name": "Martinez L.",
@@ -8109,13 +8109,13 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.81,
-      "fm": 9.08,
-      "goals": 9,
+      "pv": 14,
+      "mv": 6.82,
+      "fm": 9.14,
+      "goals": 10,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 3,
@@ -8127,7 +8127,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -8145,7 +8145,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8163,7 +8163,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -8181,7 +8181,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -8199,7 +8199,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8217,7 +8217,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -8235,7 +8235,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -8253,7 +8253,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -8271,7 +8271,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -8289,16 +8289,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.38,
-      "fm": 8.23,
-      "goals": 8,
+      "pv": 14,
+      "mv": 6.46,
+      "fm": 8.46,
+      "goals": 9,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 1,
+      "assists": 2,
       "yellow": 2,
       "red": 0,
       "name": "Esposito F.P.",
@@ -8307,7 +8307,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -8325,7 +8325,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -8343,7 +8343,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8361,7 +8361,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8379,7 +8379,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8397,7 +8397,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8415,7 +8415,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8433,7 +8433,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -8451,7 +8451,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -8469,7 +8469,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -8487,7 +8487,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -8505,7 +8505,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -8523,7 +8523,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -8541,7 +8541,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8559,7 +8559,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -8577,7 +8577,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -8595,13 +8595,13 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 12,
+      "pv": 13,
       "mv": 6.38,
-      "fm": 8.25,
-      "goals": 8,
+      "fm": 8.35,
+      "goals": 9,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 0,
@@ -8613,7 +8613,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -8631,7 +8631,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8649,7 +8649,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8667,12 +8667,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.58,
-      "fm": 7.65,
+      "pv": 14,
+      "mv": 6.43,
+      "fm": 7.43,
       "goals": 3,
       "conceded": 0,
       "penaltySaved": 0,
@@ -8685,12 +8685,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.58,
-      "fm": 7.5,
+      "pv": 14,
+      "mv": 6.46,
+      "fm": 7.32,
       "goals": 3,
       "conceded": 0,
       "penaltySaved": 0,
@@ -8703,7 +8703,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -8721,7 +8721,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -8739,12 +8739,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 6.69,
-      "fm": 8.69,
+      "pv": 14,
+      "mv": 6.64,
+      "fm": 8.5,
       "goals": 7,
       "conceded": 0,
       "penaltySaved": 0,
@@ -8757,7 +8757,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -8775,12 +8775,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 11,
-      "mv": 5.95,
-      "fm": 6.55,
+      "pv": 12,
+      "mv": 5.96,
+      "fm": 6.5,
       "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
@@ -8793,7 +8793,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -8811,7 +8811,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -8829,7 +8829,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -8847,7 +8847,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -8865,7 +8865,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 14,
@@ -8883,13 +8883,13 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 10,
-      "mv": 6.05,
-      "fm": 6.65,
-      "goals": 2,
+      "pv": 11,
+      "mv": 6.09,
+      "fm": 6.91,
+      "goals": 3,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 0,
@@ -8901,7 +8901,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -8919,7 +8919,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 15,
@@ -8937,7 +8937,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -8955,17 +8955,17 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 6,
-      "mv": 6.25,
-      "fm": 8.42,
+      "pv": 7,
+      "mv": 6.0,
+      "fm": 7.79,
       "goals": 4,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 1,
-      "yellow": 0,
+      "yellow": 1,
       "red": 0,
       "name": "Bobcek",
       "team": "Frosinone",
@@ -8973,7 +8973,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 12,
@@ -8991,13 +8991,13 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 10,
-      "mv": 5.45,
-      "fm": 5.75,
-      "goals": 1,
+      "pv": 11,
+      "mv": 5.55,
+      "fm": 6.09,
+      "goals": 2,
       "conceded": 0,
       "penaltySaved": 0,
       "assists": 0,
@@ -9009,7 +9009,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -9027,7 +9027,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -9045,7 +9045,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -9063,7 +9063,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -9081,7 +9081,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 10,
@@ -9099,7 +9099,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 11,
@@ -9117,7 +9117,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -9135,7 +9135,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -9153,7 +9153,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -9171,7 +9171,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -9189,7 +9189,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -9207,7 +9207,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -9225,12 +9225,12 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 13,
-      "mv": 5.77,
-      "fm": 5.96,
+      "pv": 14,
+      "mv": 5.75,
+      "fm": 5.93,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
@@ -9243,7 +9243,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -9261,16 +9261,16 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
-      "pv": 14,
-      "mv": 5.93,
-      "fm": 6.07,
+      "pv": 15,
+      "mv": 5.97,
+      "fm": 6.17,
       "goals": 1,
       "conceded": 0,
       "penaltySaved": 0,
-      "assists": 0,
+      "assists": 1,
       "yellow": 2,
       "red": 0,
       "name": "N'Dri",
@@ -9279,7 +9279,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 1,
@@ -9297,7 +9297,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 13,
@@ -9315,7 +9315,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 8,
@@ -9333,7 +9333,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -9351,7 +9351,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -9369,7 +9369,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -9387,7 +9387,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -9405,7 +9405,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -9423,7 +9423,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 6,
@@ -9441,7 +9441,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -9459,7 +9459,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -9477,7 +9477,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -9495,7 +9495,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 7,
@@ -9513,7 +9513,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 5,
@@ -9531,7 +9531,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 9,
@@ -9549,7 +9549,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 4,
@@ -9567,7 +9567,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -9585,7 +9585,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -9603,7 +9603,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 0,
@@ -9621,7 +9621,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     },
     {
       "pv": 2,
@@ -9639,7 +9639,7 @@
       "stats_season": 2026,
       "stats_source": "fantacalcio.it/italia",
       "stats_estimated": false,
-      "stats_updated_at": "2026-12-18T12:46:28+00:00"
+      "stats_updated_at": "2026-12-19T12:09:27+00:00"
     }
   ],
   "unmatched": [],
